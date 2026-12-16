@@ -7,7 +7,9 @@ debugging process, not just the end result.
 ## NixOS Workstation Migration
 
 Migrated my gaming PC (Ryzen 7 8700F, RTX 5070 Ti) from CachyOS to NixOS with
-Hyprland — a fully declarative, reproducible desktop.
+Hyprland — a fully declarative, reproducible desktop. *(Update 2026-12-16:
+the desktop now runs Plasma 6 on Wayland; the Hyprland details below are
+kept as history.)*
 
 ### Nvidia on Blackwell (RTX 5070 Ti)
 - 50-series (Blackwell) GPUs **require** the open kernel modules: `hardware.nvidia.open = true`.
